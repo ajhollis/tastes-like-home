@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tastes Like Home</title>
 <meta name="description" content="A family cookbook.">
+<meta name="robots" content="noindex, nofollow">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -18,16 +19,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Lora:wght@400;600&display=swap" rel="stylesheet">
 <script>
-  // The one place the book's address lives. If the book ever moves, change it here.
-  var BOOK = "https://claude.ai/artifact/Wnb7QZsxj6yfnBGaXkFgBq";
-  // After someone's first visit, the book link carries #welcome-back, so the book's welcome joke shows only once.
-  var SEEN = "tlh-seen";
-  function seen() { try { return localStorage.getItem(SEEN) === "1"; } catch (e) { return false; } }
-  function markSeen() { try { localStorage.setItem(SEEN, "1"); } catch (e) {} }
-  function bookLink() { return seen() ? BOOK + "#welcome-back" : BOOK; }
+  // The book lives right next to this page, on the same site.
+  var BOOK = "book.html";
   // Opened from the home screen icon: go straight to the book.
   if (navigator.standalone || (window.matchMedia && matchMedia("(display-mode: standalone)").matches)) {
-    var go = bookLink(); markSeen(); location.replace(go);
+    location.replace(BOOK);
   }
 </script>
 <style>
@@ -54,7 +50,7 @@
   <img class="cake" src="cake.jpg" alt="Grandmama's 12-layer chocolate cake with a slice cut away">
   <h1>Tastes Like Home</h1>
   <p class="sub">Familiar foods, fond memories</p>
-  <a class="open" id="open" href="https://claude.ai/artifact/Wnb7QZsxj6yfnBGaXkFgBq">Open the book</a>
+  <a class="open" id="open" href="book.html">Open the book</a>
 
   <section>
     <h2>Keep it on your home screen</h2>
@@ -69,12 +65,9 @@
       <li>Tap the ⋮ menu.</li>
       <li>Tap <b>Add to Home screen</b>, then <b>Add</b>.</li>
     </ol>
-    <p class="note">Do this from this page, not from inside the book, so the cake shows up as the icon. Tapping the cake opens the book.</p>
+    <p class="note">The cake shows up as the icon, and tapping it opens the book.</p>
   </section>
 </main>
-<script>
-  { const a = document.getElementById("open");
-    if (a && window.BOOK) { a.href = bookLink(); a.addEventListener("click", markSeen); } }
-</script>
+
 </body>
 </html>
