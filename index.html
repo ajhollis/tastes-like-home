@@ -20,9 +20,14 @@
 <script>
   // The one place the book's address lives. If the book ever moves, change it here.
   var BOOK = "https://claude.ai/artifact/Wnb7QZsxj6yfnBGaXkFgBq";
+  // After someone's first visit, the book link carries #welcome-back, so the book's welcome joke shows only once.
+  var SEEN = "tlh-seen";
+  function seen() { try { return localStorage.getItem(SEEN) === "1"; } catch (e) { return false; } }
+  function markSeen() { try { localStorage.setItem(SEEN, "1"); } catch (e) {} }
+  function bookLink() { return seen() ? BOOK + "#welcome-back" : BOOK; }
   // Opened from the home screen icon: go straight to the book.
   if (navigator.standalone || (window.matchMedia && matchMedia("(display-mode: standalone)").matches)) {
-    location.replace(BOOK);
+    var go = bookLink(); markSeen(); location.replace(go);
   }
 </script>
 <style>
@@ -68,7 +73,8 @@
   </section>
 </main>
 <script>
-  { const a = document.getElementById("open"); if (a && window.BOOK) a.href = BOOK; }
+  { const a = document.getElementById("open");
+    if (a && window.BOOK) { a.href = bookLink(); a.addEventListener("click", markSeen); } }
 </script>
 </body>
 </html>
