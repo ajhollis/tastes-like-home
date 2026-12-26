@@ -1439,7 +1439,7 @@ window.BOOK = {
       ],
       tips: [["Smaller batch", "1 cup butter, 1 cup brown sugar, ½ cup light corn syrup and 1 tsp baking soda. Boil 2 minutes, add the soda, and bake at 250°F for 45 minutes."]],
       card: { front: "photos/cards/caramel-puffed-corn.jpg", back: null, label: "Heather's page, titled Caramel Puffed Corn" } },
-    { id: "fudge", time: { prep: 10, cook: 15, wait: 120, waitFor: "setting" },  section: "holidays", title: "Fudge", contributor: "janet", photo: null,
+    { id: "fudge", time: { prep: 10, cook: 15, wait: 120, waitFor: "setting" },  section: "holidays", title: "Fudge", contributor: "janet", photo: "photos/fudge.jpg", alt: "A square of chocolate fudge on a red plate",
       lineage: "Grandmama's Marshmallow Cream Fudge.",
       ingredients: [
         ["3 cups", "sugar"], ["¾ cup", "margarine (1½ sticks)"], ["⅔ cup", "evaporated milk", "One 5-oz can."], ["12 oz", "semi-sweet chocolate chips"],
