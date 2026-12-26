@@ -1482,7 +1482,7 @@ window.BOOK = {
       ],
       tips: [["From the card", "\"Enjoy!\" Mama, 12/99"]],
       card: { front: "photos/cards/haystacks.jpg", back: null, label: "Grandmama's card, 12/99" } },
-    { id: "dressing", time: { prep: 25, cook: 45, wait: 0 },  section: "holidays", title: "Dressing", contributor: "evelyn", photo: null, occasions: ["Thanksgiving", "Christmas"],
+    { id: "dressing", time: { prep: 25, cook: 45, wait: 0 },  section: "holidays", title: "Dressing", contributor: "evelyn", photo: "photos/dressing.jpg", alt: "Christmas dinner plate with cornbread dressing under gravy, beside ham, macaroni salad, butter beans and a roll", occasions: ["Thanksgiving", "Christmas"],
       ingredients: [
         ["12", "leftover corn muffins"], ["4–5", "eggs"], ["1 tbsp", "sage"], ["", "salt and pepper"], ["1", "onion, finely chopped"],
         ["1½ cans", "chicken broth"], ["7", "slices bread, wet or toasted"], ["1 stick", "butter, melted"], ["1 sleeve", "saltine crackers"], ["6–7 cups", "chicken stock"]
